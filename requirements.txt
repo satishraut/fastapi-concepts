@@ -3,3 +3,6 @@ pydantic
 python-jose
 passlib[bcrypt]
 python-multipart
+bs4
+requests
+slowapi
